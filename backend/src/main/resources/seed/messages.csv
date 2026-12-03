@@ -1,0 +1,178 @@
+text,label
+"URGENT: Your SBI account has been temporarily blocked. Click http://sbi-secure-login.tk/verify to unlock immediately.",SCAM
+"Dear customer your HDFC Bank account will be suspended within 24 hours. Update KYC at http://hdfckyc-update.ml/verify",SCAM
+"Congratulations! You have won Rs.50000 in KBC lottery. Call 9876543210 to claim your prize.",SCAM
+"Your Paytm wallet is frozen due to suspicious activity. Login at http://paytm-verify.cf/login to restore.",SCAM
+"ALERT: Unauthorized login detected on your Axis Bank account. Verify identity at http://axisbank-secure.gq/auth",SCAM
+"You have a pending PF amount of Rs.87500. Call 8765432109 or visit http://epfo-claim.tk/apply now.",SCAM
+"Dear user income tax refund of Rs.15420 is pending. Submit details at http://incometax-refund.ml/claim",SCAM
+"Your Amazon package is on hold. Pay Rs.49 shipping fee at http://amazon-delivery.cf/pay",SCAM
+"WINNER: Your mobile number selected for Rs.1 crore prize. Send Aadhar details to claim. Call 7654321098",SCAM
+"Your Jio SIM will be deactivated in 24 hours. Update documents at http://jio-kyc.gq/update immediately.",SCAM
+"IRCTC: Refund of Rs.3200 pending approval. Submit bank details at http://irctc-refund.tk/claim",SCAM
+"Dear Account Holder your net banking access is blocked due to multiple failed attempts. Reset at http://sbinetbanking.ml",SCAM
+"Flipkart: You have an unclaimed cashback of Rs.2500. Claim now at http://flipkart-cashback.cf/redeem",SCAM
+"Government scheme: Get Rs.6000 per month. Register at http://pm-yojana.tk/register with Aadhar number.",SCAM
+"Your CIBIL score has been updated. Loan approved Rs.5 lakh at 0% interest. Apply at http://loan-approved.gq",SCAM
+"Dear Customer your UPI ID has been deactivated. Reactivate at http://upi-activate.ml/restore now.",SCAM
+"WhatsApp: Your account will expire in 24 hours. Pay Rs.99 to continue using at http://whatsapp-renew.tk",SCAM
+"ELECTRICITY DEPARTMENT: Your electricity will be cut tonight. Pay outstanding Rs.1850 to 9988776655@paytm",SCAM
+"You have been selected for free iPhone 14 giveaway. Register at http://apple-gift.cf/claim. Limited time!",SCAM
+"Your Netflix subscription failed. Update payment at http://netflix-billing.ml/update or account suspended.",SCAM
+"Dear Sir your AADHAAR has been linked to criminal activity. Call 7777888899 immediately to avoid arrest.",SCAM
+"KOTAK Bank: Your debit card is blocked. Unblock by sharing OTP sent to your registered number.",SCAM
+"RBI Notice: Your account will be frozen due to non-compliance. Update PAN at http://rbi-kyc.gq/update",SCAM
+"Dear user your Google Pay account limit exceeded. Verify identity at http://googlepay-verify.tk/auth",SCAM
+"PhonePe: Transaction of Rs.9999 initiated from your account. If not you call 9865432100 immediately.",SCAM
+"Canara Bank: KYC incomplete. Account will close in 48 hours. Update at http://canarabank-kyc.ml/update",SCAM
+"You won a Samsung Galaxy S23 in lucky draw. Click http://samsung-winner.cf/claim to collect your prize.",SCAM
+"BSNL: Your SIM card will be blocked. Submit Aadhaar copy to 8800998877 or visit http://bsnl-kyc.gq",SCAM
+"Income Tax Department: Excess tax credit Rs.47800 approved. Submit form at http://it-credit.tk/submit",SCAM
+"Dear Airtel customer plan expires tonight. Recharge Rs.299 at http://airtel-recharge.ml/now for 84 days",SCAM
+"Urgent: Your PNB credit card expired. Apply new card at http://pnb-newcard.cf/apply to avoid charges.",SCAM
+"Free vaccine registration open. Book slot at http://covid-vaccine.gq/register. Limited slots available!",SCAM
+"Your EPF amount Rs.1,25,000 ready for withdrawal. Click http://epf-withdrawal.tk/claim with Aadhaar.",SCAM
+"CBI Notice: You are under investigation for money laundering. Contact 9900112233 immediately to avoid arrest.",SCAM
+"Your Snapdeal order has been cancelled. Rs.1299 refund to your account. Confirm bank details on http://snapdeal-refund.ml",SCAM
+"HDFC Credit Card: Reward points 15000 expiring. Redeem at http://hdfcreward.cf/redeem before midnight.",SCAM
+"Ola: Earn Rs.5000 extra this weekend driving for Ola. Register as driver at http://ola-driver.gq/signup",SCAM
+"Dear Account Holder: Final warning before account closure. KYC pending. SMS YES to 56789 immediately.",SCAM
+"Your Zomato Pro membership expires today. Renew Rs.149 at http://zomato-renew.tk/pay to keep benefits.",SCAM
+"You have unclaimed shares worth Rs.2.4 lakh in IEPF. Claim at http://iepf-shares.ml/claim with PAN.",SCAM
+"FAKE NOTICE: Electricity bill overdue. Pay Rs.3450 to prevent disconnection tonight. UPI: elec@paytm",SCAM
+"Dear Swiggy user food delivery delayed. Get Rs.200 cashback. Claim at http://swiggy-refund.cf/claim",SCAM
+"Your ICICI Bank account blocked for security review. Reactivate at http://icicibank-verify.gq/auth",SCAM
+"GST Department: Input tax credit Rs.89000 available. File at http://gst-credit.tk/file before deadline.",SCAM
+"Uber: Earn Rs.3000 bonus completing 20 rides this weekend. Download at http://uber-bonus.ml/register",SCAM
+"BOI: Net banking service temporarily unavailable due to maintenance. Reset password at http://boi-reset.cf",SCAM
+"Your voter ID has discrepancies. Update details at http://voter-update.gq/correct or face cancellation.",SCAM
+"BREAKING: Rs.2000 note exchange deadline tomorrow. Exchange at nearest bank or lose the money forever.",SCAM
+"Free Jio fiber connection offer. Register at http://jiofree-offer.tk/apply. Limited offer ends tonight.",SCAM
+"Your BHIM UPI is deactivated. Reactivate by calling 1800-XXX-XXXX and sharing your PIN for verification.",SCAM
+"Dear customer your SBI account has been successfully renewed. Thank you for banking with us.",LEGITIMATE
+"Your OTP for net banking login is 847291. Valid for 10 minutes. Do not share with anyone.",LEGITIMATE
+"Transaction alert: Rs.5000 debited from your HDFC account via UPI on 15-Jan-2024 at 2:34 PM.",LEGITIMATE
+"Your Amazon order #408-123456 has been shipped. Expected delivery by 20-Jan-2024.",LEGITIMATE
+"Dear customer your ICICI Bank statement for December is now available. Login to view.",LEGITIMATE
+"Reminder: Your upcoming EMI of Rs.12500 is due on 25th January. Ensure sufficient balance.",LEGITIMATE
+"Your Paytm transaction of Rs.299 to Jio is successful. Transaction ID: TXN123456789",LEGITIMATE
+"OTP for login to PhonePe is 923847. This OTP will expire in 5 minutes. Do not share.",LEGITIMATE
+"Your appointment with Dr. Sharma on 18-Jan at 10 AM is confirmed at Apollo Hospital.",LEGITIMATE
+"Flipkart: Your order for Redmi Note 12 (Blue 128GB) has been confirmed. Order ID FL-9876",LEGITIMATE
+"Dear user your HDFC credit card bill of Rs.8750 is due on 28th January. Pay to avoid charges.",LEGITIMATE
+"Your Zomato order from Domino's is out for delivery. Estimated arrival: 25 minutes.",LEGITIMATE
+"Jio: Your plan expires on 20-Jan. Recharge with Rs.399 for 84 days unlimited benefits.",LEGITIMATE
+"IRCTC booking confirmed: Train 12951 Mumbai Rajdhani on 25-Jan-2024. PNR: 1234567890",LEGITIMATE
+"Your Swiggy order has been delivered. Rate your experience to help us improve.",LEGITIMATE
+"Monthly statement: Axis Bank Savings account. Opening balance Rs.45,230. Closing Rs.42,180.",LEGITIMATE
+"Your Mutual Fund NAV as on 15-Jan: HDFC Top 100 - Rs.942.34, up 1.2% from yesterday.",LEGITIMATE
+"EPF account statement for FY 2023-24 is available. Login to epfindia.gov.in to download.",LEGITIMATE
+"Your UPI handle username@ybl is now active. Keep your MPIN secure and do not share it.",LEGITIMATE
+"Reminder: Annual maintenance charge of Rs.750 for your demat account due on 31-March.",LEGITIMATE
+"Your Ola ride from MG Road to Airport on Sunday is confirmed. Driver Ravi is on the way.",LEGITIMATE
+"GST filing reminder: Return for December 2023 due by 20th January. Login to GST portal.",LEGITIMATE
+"Your Airtel number 98765-XXXXX postpaid bill of Rs.699 is generated. Pay by 15th Feb.",LEGITIMATE
+"Income Tax: Your Form 26AS for FY 2022-23 updated. Login to e-filing portal to view.",LEGITIMATE
+"Transaction: Rs.12000 credited to your SBI account from NEFT. Ref: HDFC0000123456",LEGITIMATE
+"Your Myntra order shipped: Levi's Jeans (Blue, 32). Expected delivery Thursday.",LEGITIMATE
+"Kotak 811 Account: Your FD of Rs.50000 matured. Amount credited with interest Rs.52430.",LEGITIMATE
+"Dear voter your polling station for upcoming election is Govt School, Ward 15, Booth 3.",LEGITIMATE
+"BSNL: Your broadband connection has been renewed for 3 months. Speed: 100 Mbps unlimited.",LEGITIMATE
+"PNB: Your NEFT transfer of Rs.25000 to Amit Kumar account xx1234 is successful.",LEGITIMATE
+"Your health insurance policy No. HI-123456 is due for renewal on 1st March 2024.",LEGITIMATE
+"Canara Bank: FD interest of Rs.3450 credited for quarter ending December 2023.",LEGITIMATE
+"Your CIBIL credit score is 782. Keep maintaining timely repayments for a healthy score.",LEGITIMATE
+"BOI: Net banking maintenance scheduled 2 AM to 4 AM on Sunday. Plan transactions accordingly.",LEGITIMATE
+"Your UIDAI Aadhaar demographic update request is received. Status: Under processing.",LEGITIMATE
+"Reminder: ITR filing deadline for AY 2023-24 is 31st July. File early to avoid penalty.",LEGITIMATE
+"Dear customer your Jio broadband installation appointment is tomorrow at 10 AM.",LEGITIMATE
+"Your Swiggy Instamart order of groceries delivered. Items: Milk, Bread, Eggs, Butter.",LEGITIMATE
+"Axis Bank: Your salary of Rs.65000 credited on 1st February by company XYZ Pvt Ltd.",LEGITIMATE
+"Your HDFC mutual fund SIP of Rs.5000 for HDFC Flexi Cap Fund executed successfully.",LEGITIMATE
+"Uber: Receipt for your trip on Monday. Total: Rs.187. Payment via PhonePe.",LEGITIMATE
+"Your DigiLocker account has been created. Documents: PAN, Driving Licence available.",LEGITIMATE
+"ICICI Lombard: Your two-wheeler insurance policy renewed for 1 year. Policy: TW-654321",LEGITIMATE
+"Good news: Your home loan EMI has been reduced by Rs.1200 due to RBI rate cut.",LEGITIMATE
+"Your NSDL PAN Card application status: Dispatched. Expected delivery: 7-10 working days.",LEGITIMATE
+"Phonepe: Rs.500 added to your wallet via UPI collect from HDFC Bank account.",LEGITIMATE
+"Your National Pension System (NPS) contribution for January: Rs.5000 acknowledged.",LEGITIMATE
+"IRCTC: Tatkal booking window open. Train 12951 BOM-NDLS 25-Jan has 4 seats available.",LEGITIMATE
+"Dear Myntra customer your exchange request for Puma shoes accepted. Pick up in 2 days.",LEGITIMATE
+"Amazon Prime: Your membership renewed successfully. Valid until 15-Jan-2025.",LEGITIMATE
+"Flipkart: Big Billion Days sale starts 15th Oct. Electronics up to 80% off. Explore deals.",LEGITIMATE
+"Your HDFC Bank Regalia credit card statement: Amount due Rs.23,750. Min due Rs.1,187.",LEGITIMATE
+"SBI YONO: Instant personal loan up to Rs.5 lakh approved for you. Apply within the app.",LEGITIMATE
+"Your Paytm Payments Bank savings account earning 4% per annum interest.",LEGITIMATE
+"Registration complete for Apollo Health Check package. Appointment on 22-Jan at 8 AM.",LEGITIMATE
+"PhonePe: Security alert - new device login detected from Delhi. If not you, change PIN.",LEGITIMATE
+"Your EPF transfer claim has been approved. Amount Rs.2,34,500 will credit in 7 days.",LEGITIMATE
+"Jio Preview Offer: 1 month additional validity added free to your Jio Fiber plan.",LEGITIMATE
+"Zomato: Order confirmation from Paradise Biryani. Estimated 35 mins. Order #ZOM-56789",LEGITIMATE
+"Your Kotak bank 811 zero-balance account is active. Earn 4% interest on savings.",LEGITIMATE
+"Axis Bank: Your credit card application approved. Card dispatched. Arrive in 7 days.",LEGITIMATE
+"URGENT: Rs.2 lakh lottery won on your mobile number! Call 9999988888 to claim prize. Last chance!",SCAM
+"Your bank account blocked. Click http://bit.ly/bankverify to unblock within 2 hours.",SCAM
+"Government giving free solar panel to every home. Apply at http://solar-scheme.ml/apply",SCAM
+"Get easy loan Rs.5 lakh in 10 minutes no documents. WhatsApp 8899001122 for instant approval.",SCAM
+"Your KYC expired. Account closing in 2 hours. Share OTP to agent for quick KYC update.",SCAM
+"Dear voter FREE Rs.2000 cash transferred to bank under election scheme. Verify at link.",SCAM
+"Work from home earn Rs.50000 per month. No experience needed. Register http://wfh-earn.tk",SCAM
+"Your aadhar card linked to 5 criminal cases. Call officer 9871234560 to resolve urgently.",SCAM
+"SBI YONO special offer: 50000 reward points credited. Redeem at http://sbi-reward.cf/redeem",SCAM
+"You have pending GST refund Rs.45000. Submit form 15CB at http://gst-refund.gq/submit",SCAM
+"Crypto investment guaranteed 300% returns in 7 days. Invest Rs.10000 get Rs.30000 back.",SCAM
+"Dear Friend I am stuck abroad and need urgent money transfer. Please help me. It's emergency.",SCAM
+"Your OLA account hacked. Rs.2500 debited. Call 7788990011 to reverse transaction now.",SCAM
+"Electricity Board: Meter reading error detected. Pay extra Rs.890 to 9988001122@okaxis",SCAM
+"Free laptop from government digital scheme for students. Apply http://laptop-scheme.cf",SCAM
+"Your Jio number to be ported out. Cancel by clicking http://jio-cancel-porting.ml/cancel",SCAM
+"Breaking: 100% job guarantee after 3-month course. Enroll http://job-course.tk/enroll",SCAM
+"Your vehicle insurance expired. Renew immediately http://insurance-renew.gq or face fine.",SCAM
+"Get new Aadhar card Rs.50 only. Apply at http://aadhar-new.cf/apply before deadline.",SCAM
+"You are selected for PM Awas Yojana house. Send Rs.5000 registration fee to 8877665544@ybl",SCAM
+"Free CIBIL score improvement guaranteed. Pay Rs.999 and score goes to 800+ in 7 days.",SCAM
+"RTO: Your driving license suspended. Pay fine Rs.1500 at http://rto-fine.tk/pay urgently.",SCAM
+"Redeem 10000 Google Play credits! Click http://googleplay-free.ml/claim. Valid 24 hours.",SCAM
+"ESIC notice: Your employer deducted PF but not deposited. File complaint http://esic.gq",SCAM
+"Mutual fund Rs.75000 matured. Claim at http://mf-claim.cf/withdraw with PAN and Aadhar.",SCAM
+"Your Truecaller profile shows criminal record. Remove it by calling 9900887766 now.",SCAM
+"NABARD scheme: Rs.3 lakh farm loan at 2% interest. Apply http://nabard-loan.gq/apply",SCAM
+"Your Samsung TV warranty expiring. Extend at http://samsung-warranty.tk/extend Rs.1499",SCAM
+"Free government health insurance up to Rs.5 lakh. Register http://ayushman-free.ml",SCAM
+"Dear user verify your PAN card http://pan-verify.cf/check or face Rs.10000 penalty.",SCAM
+"Railway refund Rs.4500 pending. Claim at http://rail-refund.gq/claim with PNR number.",SCAM
+"Work as Amazon delivery partner earn Rs.1200 per day. Apply http://amazon-job.tk",SCAM
+"Your TRAI complaint filed against your number for spam calls. Respond http://trai.cf",SCAM
+"Myntra Big Sale: Extra Rs.1000 cashback on Rs.2000 purchase. Shop http://myntra-offer.ml",SCAM
+"Emergency: Family member met accident. Send Rs.50000 on this number 9870001234 urgently.",SCAM
+"Your voter ID application rejected. Reapply with fee Rs.300 at http://voter-fee.gq/pay",SCAM
+"Crypto wallet Rs.2.4 lakh locked due to KYC failure. Unlock http://crypto-kyc.tk/unlock",SCAM
+"Get PAN card in 24 hours Rs.199 only. Apply http://pan-fast.cf/apply with Aadhar number.",SCAM
+"IRCTC account suspended due to suspicious activity. Verify http://irctcverify.ml/auth",SCAM
+"Your EPF account hacked Rs.50000 withdrawn. Block by calling 1800XXXXXX immediately.",SCAM
+"Duplicate SIM issued on your number. Cancel at http://sim-cancel.gq/block immediately.",SCAM
+"PhonePe cashback offer: Spend Rs.500 get Rs.1000 cashback. Activate http://pe-offer.tk",SCAM
+"Your Airtel number will be blocked if you don't share OTP received in next 2 minutes.",SCAM
+"Custom duty notification: Package held at customs. Pay Rs.4500 at http://customs-pay.ml",SCAM
+"You are eligible for Pradhan Mantri scheme Rs.8000 per month. Register http://pm-8000.cf",SCAM
+"HDFC: Transaction of Rs.47000 initiated. If not done by you call 9898980000 immediately.",SCAM
+"Your email hacked and 50000 personal data sold. Secure account http://email-secure.gq",SCAM
+"Brand new car at Rs.1 lakh only from seizure auction. Book http://car-auction.tk/book",SCAM
+"Your SBI ATM card cloned. Block immediately by clicking http://sbi-block.ml/atm now.",SCAM
+"50% off on all medicines from online pharmacy. Shop http://medicine-offer.cf register now.",SCAM
+"Dear customer your Aadhaar enrollment will expire. Renew fee Rs.299 http://aadhaar-renew.gq",SCAM
+"You have been issued a legal notice from Delhi High Court case 2024/1234. Call 9811223344.",SCAM
+"Your DigiLocker account hacked. Secure documents at http://digilocker-secure.tk urgently.",SCAM
+"National award winner: Your account selected for PM digital literacy scheme Rs.15000.",SCAM
+"Your BPCL petrol pump reward points Rs.2500 expiring. Redeem http://bpcl-reward.ml/now",SCAM
+"TATA Motors lucky draw: Win free Nexon EV. Register http://tata-lucky.cf/register today.",SCAM
+"Your Samsung Galaxy unpacked 50% off offer. Buy http://samsung-sale.gq/galaxy limited!",SCAM
+"Cyber crime department: Illegal content detected on your device. Pay fine Rs.3000 urgently.",SCAM
+"Get permanent job in central government. Pay Rs.2000 registration http://govt-job.tk",SCAM
+"Free Covid booster at home. Register http://covid-booster.ml/home with Aadhaar for free.",SCAM
+"Your Honda car service reminder. Rs.2500 cashback offer. Book http://honda-service.cf",SCAM
+"Get free solar power subsidy Rs.78000 from PM Surya Ghar scheme. Apply http://solar.gq",SCAM
+"Your CIBIL score decreased due to unknown enquiry. Fix it http://cibil-fix.tk/restore",SCAM
+"PayTM: Rs.10000 cashback on completing 5 UPI transactions today. Activate in app now.",SCAM
+"Your HDFC ERGO policy payment failed. Renew at http://ergo-renew.ml/pay to avoid lapse.",SCAM
+"India Post: Your parcel from UK held at Mumbai customs. Tracking http://indiapost-track.cf",SCAM

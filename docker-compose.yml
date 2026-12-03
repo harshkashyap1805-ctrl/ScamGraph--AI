@@ -1,0 +1,57 @@
+version: "3.9"
+
+services:
+
+  postgres:
+    image: postgres:15-alpine
+    container_name: scamgraph-postgres
+    environment:
+      POSTGRES_DB: scamgraph
+      POSTGRES_USER: scamgraph
+      POSTGRES_PASSWORD: scamgraph
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U scamgraph"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: ../Dockerfile.backend
+    container_name: scamgraph-backend
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/scamgraph
+      SPRING_DATASOURCE_USERNAME: scamgraph
+      SPRING_DATASOURCE_PASSWORD: scamgraph
+      SPRING_PROFILES_ACTIVE: prod
+      JWT_SECRET: ${JWT_SECRET:-change-me-in-production-must-be-32-chars-min}
+      JWT_EXPIRY_MS: 86400000
+      MODEL_DIR: /app/models
+    ports:
+      - "8080:8080"
+    volumes:
+      - models:/app/models
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: ../Dockerfile.frontend
+    container_name: scamgraph-frontend
+    depends_on:
+      - backend
+    ports:
+      - "5173:80"
+    environment:
+      VITE_API_BASE_URL: http://localhost:8080
+
+volumes:
+  pgdata:
+  models:

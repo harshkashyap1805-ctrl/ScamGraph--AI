@@ -1,0 +1,101 @@
+/* Global dark cybersecurity theme */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #0d1117;
+  --bg-secondary: #161b22;
+  --bg-card: #1c2128;
+  --border: #21262d;
+  --text-primary: #e6edf3;
+  --text-muted: #8b949e;
+  --accent-blue: #58a6ff;
+  --accent-cyan: #39d0d8;
+  --accent-purple: #d2a8ff;
+  --risk-low: #3fb950;
+  --risk-medium: #e3b341;
+  --risk-high: #f78166;
+  --risk-critical: #ff4444;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: -apple-system, "Segoe UI", system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-primary); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
+
+/* Risk badge colors */
+.risk-low    { color: var(--risk-low); background: rgba(63,185,80,0.1); }
+.risk-medium { color: var(--risk-medium); background: rgba(227,179,65,0.1); }
+.risk-high   { color: var(--risk-high); background: rgba(247,129,102,0.1); }
+.risk-critical { color: var(--risk-critical); background: rgba(255,68,68,0.1); }
+
+/* Card */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+/* Input */
+.input-dark {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  border-radius: 6px;
+  padding: 10px 14px;
+  width: 100%;
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+.input-dark:focus {
+  outline: none;
+  border-color: var(--accent-blue);
+}
+.input-dark::placeholder { color: var(--text-muted); }
+
+/* Button */
+.btn-primary {
+  background: var(--accent-blue);
+  color: #0d1117;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+  transition: opacity 0.2s;
+}
+.btn-primary:hover { opacity: 0.85; }
+.btn-primary:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.btn-secondary {
+  background: transparent;
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-weight: 500;
+  cursor: pointer;
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+.btn-secondary:hover { border-color: var(--accent-blue); color: var(--accent-blue); }
